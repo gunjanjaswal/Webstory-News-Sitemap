@@ -3,7 +3,7 @@
  * Plugin Name: Web Story News Sitemap
  * Description: Generates a Google News sitemap for web stories
  * Version: 1.1
- * Author: Gunjan Jaswaal
+ * Author: Gunjan Jaswal
  * Author URI: https://www.gunjanjaswal.me
  * Author Email: hello@gunjanjaswal.me
  * License: GPL2
