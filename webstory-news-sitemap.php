@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Web Story News Sitemap
  * Description: Generates a Google News sitemap for web stories
- * Version: 1.1
+ * Version: 1.1.1
  * Author: Gunjan Jaswal
  * Author URI: https://www.gunjanjaswal.me
  * Author Email: hello@gunjanjaswal.me
@@ -12,7 +12,7 @@
 if (!defined('ABSPATH')) exit;
 
 // Define constants
-define('WEBSTORY_NEWS_SITEMAP_VERSION', '1.1');
+define('WEBSTORY_NEWS_SITEMAP_VERSION', '1.1.1');
 define('WEBSTORY_NEWS_SITEMAP_PATH', plugin_dir_path(__FILE__));
 define('WEBSTORY_NEWS_SITEMAP_URL', plugin_dir_url(__FILE__));
 
