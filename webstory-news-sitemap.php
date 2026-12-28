@@ -202,7 +202,7 @@ class WebStory_News_Sitemap {
 				$permalink = get_permalink();
 				
 				// Get post date in IST timezone (UTC+5:30)
-				$post_date = get_post_time('Y-m-d H:i:s', false, $post_id);
+				$post_date = get_post_time('Y-m-d H:i:s', true, $post_id);
 				$date_obj = new DateTime($post_date, new DateTimeZone('UTC'));
 				$date_obj->setTimezone(new DateTimeZone('Asia/Kolkata')); // IST timezone
 				$publication_date = $date_obj->format('c'); // ISO 8601 format
@@ -235,7 +235,7 @@ class WebStory_News_Sitemap {
 				}
 				
 				// Add lastmod tag with the post's modified date in IST timezone
-				$modified_date = get_post_modified_time('Y-m-d H:i:s', false, $post_id);
+				$modified_date = get_post_modified_time('Y-m-d H:i:s', true, $post_id);
 				$modified_date_obj = new DateTime($modified_date, new DateTimeZone('UTC'));
 				$modified_date_obj->setTimezone(new DateTimeZone('Asia/Kolkata')); // IST timezone
 				$lastmod_date = $modified_date_obj->format('c'); // ISO 8601 format
